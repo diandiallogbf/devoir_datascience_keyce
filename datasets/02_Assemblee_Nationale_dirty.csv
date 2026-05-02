@@ -1,0 +1,151 @@
+﻿ID_Depute,Nom_Complet,Parti_Politique,Circonscription,Region,Fonction,Commission,Date_Naissance,Genre,Niveau_Education,Nb_Mandats,Taux_Presence_Pct,Salaire_Mensuel_GNF,Nb_Projets_Loi_Deposes,Adresse_Email
+AN-001,Ibrahima Sory Barry,UFR,Siguiri,Kindia,Député Ordinaire,Commission des Lois,1993-06-09 00:00:00,Masculin,Licence,2,96.9,15000000,13,depute0@assemblee-guinee.gn
+AN-002,Mamadou Alpha Diallo,UPR,Coyah,Kindia,Secrétaire Général,Commission Agriculture,1967-04-02 00:00:00,Masculin,Licence,4,85.8,8000000,19,depute1@assemblee-guinee.gn
+AN-003,Hadja Mariama Sylla,UFR,Macenta,Conakry,Secrétaire Général,Commission Santé,1972-02-12 00:00:00,Masculin,Doctorat,3,48.4,10000000,10,depute2@assemblee-guinee.gn
+AN-004,Oumar Baldé Diallo,GPC,Lélouma,Mamou,Questeur,Commission Agriculture,1975-01-12 00:00:00,Masculin,Master,1,92.1,20000000,2,depute3@assemblee-guinee.gn
+AN-005,Ibrahima Sory Barry,PEDN,Lélouma,Boké,Questeur,Commission des Lois,1976-10-12 00:00:00,Masculin,Master,1,69.2,10000000,16,depute4@assemblee-guinee.gn
+AN-006,Oumar Baldé Diallo,UFDG,Macenta,Boké,Député Ordinaire,Commission des Finances,1970-03-05 00:00:00,Masculin,Baccalauréat,1,93.7,10000000,11,depute5@assemblee-guinee.gn
+AN-007,Oumar Baldé Diallo,Indépendant,Mamou,Faranah,Secrétaire Général,Commission Santé,1976-09-13 00:00:00,Masculin,Doctorat,2,88.0,20000000,14,depute6@assemblee-guinee.gn
+AN-008,Mamadou Alpha Diallo,UFR,Kankan,Nzérékoré,Secrétaire Général,Commission des Finances,1975-12-06 00:00:00,Masculin,Baccalauréat,4,65.5,10000000,15,depute7@assemblee-guinee.gn
+AN-009,Fatoumata Bah Kourouma,GPC,Lélouma,Kindia,Secrétaire Général,Commission des Finances,1968-08-06 00:00:00,Masculin,Baccalauréat,3,41.3,10000000,4,depute8@assemblee-guinee.gn
+AN-010,Mamadou Alpha Diallo,PEDN,Nzérékoré,Mamou,Secrétaire Général,Commission Agriculture,1993-11-14 00:00:00,Masculin,Master,4,56.1,8000000,19,depute9@assemblee-guinee.gn
+AN-011,Hadja Mariama Sylla,UFDG,Forécariah,Nzérékoré,Député Ordinaire,Commission des Lois,1978-06-11 00:00:00,Masculin,Doctorat,4,72.5,8000000,5,depute10@assemblee-guinee.gn
+AN-012,Cellou Dalein Diallo,RPG Arc-en-Ciel,Dubréka,Kindia,Questeur,Commission des Finances,1993-01-17 00:00:00,Masculin,Licence,4,78.0,20000000,18,depute11@assemblee-guinee.gn
+AN-013,Ibrahima Sory Barry,UFDG,Boffa,Nzérékoré,Questeur,Commission Santé,1981-04-17 00:00:00,Masculin,Baccalauréat,1,55.5,8000000,4,depute12@assemblee-guinee.gn
+AN-014,Bintou Camara Sow,UPR,Nzérékoré,Conakry,Président,Commission Agriculture,1974-07-14 00:00:00,Masculin,Licence,3,48.4,8000000,2,depute13@assemblee-guinee.gn
+AN-015,Fatoumata Bah Kourouma,RPG Arc-en-Ciel,Siguiri,Nzérékoré,Questeur,Commission Santé,1975-10-27 00:00:00,Masculin,Doctorat,3,90.1,10000000,0,depute14@assemblee-guinee.gn
+AN-016,Hadja Mariama Sylla,PEDN,Macenta,Boké,Secrétaire Général,Commission des Finances,1960-12-07 00:00:00,Masculin,Baccalauréat,4,99.1,15000000,5,depute15@assemblee-guinee.gn
+AN-017,Cellou Dalein Diallo,UFDG,Nzérékoré,Kankan,Vice-Président,Commission Santé,1998-09-25 00:00:00,Masculin,Licence,1,71.5,8000000,14,depute16@assemblee-guinee.gn
+AN-018,Hadja Mariama Sylla,GPC,Dalaba,Nzérékoré,Secrétaire Général,Commission Agriculture,1984-01-24 00:00:00,Masculin,Licence,1,50.3,15000000,1,depute17@assemblee-guinee.gn
+AN-019,Fatoumata Bah Kourouma,PEDN,Faranah,Conakry,Secrétaire Général,Commission Agriculture,1985-05-25 00:00:00,Masculin,Master,3,56.3,8000000,2,depute18@assemblee-guinee.gn
+AN-020,Mamadou Alpha Diallo,RPG Arc-en-Ciel,Boké,Nzérékoré,Questeur,Commission des Lois,1980-12-18 00:00:00,Masculin,Doctorat,1,41.1,8000000,16,depute19@assemblee-guinee.gn
+AN-021,Cellou Dalein Diallo,UPR,Faranah,Labé,Président,Commission Santé,1963-02-21 00:00:00,Masculin,Doctorat,1,94.9,20000000,11,depute20@assemblee-guinee.gn
+AN-022,Bintou Camara Sow,GPC,Faranah,Conakry,Député Ordinaire,Commission Agriculture,1976-01-22 00:00:00,Masculin,Doctorat,1,47.1,20000000,17,depute21@assemblee-guinee.gn
+AN-023,Oumar Baldé Diallo,UPR,Kissidougou,Kankan,Vice-Président,Commission Agriculture,1953-10-10 00:00:00,Masculin,Baccalauréat,2,74.6,20000000,14,depute22@assemblee-guinee.gn
+AN-024,Fatoumata Bah Kourouma,UFR,Kankan,Labé,Vice-Président,Commission des Lois,1975-10-22 00:00:00,Masculin,Master,4,56.4,15000000,11,depute23@assemblee-guinee.gn
+AN-025,Fatoumata Bah Kourouma,GPC,Boké,Conakry,Président,Commission Agriculture,1957-02-02 00:00:00,Masculin,Baccalauréat,3,73.3,10000000,15,depute24@assemblee-guinee.gn
+AN-026,Oumar Baldé Diallo,UFR,Kissidougou,Mamou,Secrétaire Général,Commission des Finances,1981-01-27 00:00:00,Masculin,Doctorat,3,79.1,8000000,7,depute25@assemblee-guinee.gn
+AN-027,Mamadou Alpha Diallo,GPC,Kindia,Kindia,Député Ordinaire,Commission Santé,1989-09-08 00:00:00,Masculin,Baccalauréat,2,89.8,8000000,13,depute26@assemblee-guinee.gn
+AN-028,Cellou Dalein Diallo,RPG Arc-en-Ciel,Faranah,Conakry,Député Ordinaire,Commission des Lois,1973-01-03 00:00:00,Masculin,Licence,4,52.4,8000000,16,depute27@assemblee-guinee.gn
+AN-029,Ibrahima Sory Barry,Indépendant,Mamou,Kankan,Député Ordinaire,Commission des Finances,1992-12-24 00:00:00,Masculin,Baccalauréat,3,40.7,15000000,7,depute28@assemblee-guinee.gn
+AN-030,Hadja Mariama Sylla,Indépendant,Nzérékoré,Faranah,Questeur,Commission des Finances,1969-03-13 00:00:00,Masculin,Baccalauréat,1,48.2,20000000,14,depute29@assemblee-guinee.gn
+AN-030,Bintou Camara Sow,UFR,Kindia,Kindia,Secrétaire Général,Commission Santé,1968-02-17 00:00:00,Masculin,Doctorat,3,94.0,10000000,13,depute30@assemblee-guinee.gn
+AN-032,Mamadou Alpha Diallo,UFR,Labé,Conakry,Vice-Président,Commission des Lois,1998-04-27 00:00:00,Masculin,Licence,1,92.4,15000000,17,depute31@assemblee-guinee.gn
+AN-033,Sékou Koundouno,UPR,Nzérékoré,Kindia,Vice-Président,Commission Agriculture,1974-04-29 00:00:00,Masculin,Doctorat,2,75.8,20000000,19,depute32@assemblee-guinee.gn
+AN-034,Cellou Dalein Diallo,UFDG,Mamou,Nzérékoré,Secrétaire Général,Commission des Lois,1974-05-15 00:00:00,Masculin,Licence,1,76.0,15000000,6,depute33@assemblee-guinee.gn
+AN-035,Bintou Camara Sow,GPC,Boké,Conakry,Vice-Président,Commission Agriculture,1962-04-26 00:00:00,Masculin,Licence,3,79.9,10000000,2,depute34@assemblee-guinee.gn
+AN-036,Ibrahima Sory Barry,GPC,Kindia,Labé,Questeur,Commission Santé,1959-10-20 00:00:00,Masculin,Licence,3,50.5,20000000,11,depute35@assemblee-guinee.gn
+AN-037,Fatoumata Bah Kourouma,GPC,Dubréka,Kankan,Député Ordinaire,Commission Santé,1971-06-20 00:00:00,Masculin,Doctorat,3,94.9,15000000,2,depute36@assemblee-guinee.gn
+AN-038,Sékou Koundouno,GPC,Lélouma,Boké,Vice-Président,Commission des Finances,1971-10-02 00:00:00,Masculin,Licence,2,65.1,10000000,19,depute37@assemblee-guinee.gn
+AN-039,Fatoumata Bah Kourouma,UFDG,Kankan,Boké,Questeur,Commission des Finances,1954-07-22 00:00:00,Masculin,Master,2,63.0,8000000,13,depute38@assemblee-guinee.gn
+AN-040,Mamadou Alpha Diallo,UPR,Siguiri,Kankan,Député Ordinaire,Commission des Finances,1997-08-23 00:00:00,Masculin,Master,4,71.1,10000000,14,depute39@assemblee-guinee.gn
+AN-041,Bintou Camara Sow,UFR,Mamou,Faranah,Secrétaire Général,Commission Santé,1970-03-31 00:00:00,Masculin,Master,3,42.8,8000000,13,depute40@assemblee-guinee.gn
+AN-042,Oumar Baldé Diallo,Indépendant,Boffa,Kankan,Secrétaire Général,Commission Agriculture,1970-11-21 00:00:00,Masculin,Master,1,50.0,15000000,6,depute41@assemblee-guinee.gn
+AN-043,Mamadou Alpha Diallo,UFDG,Faranah,Nzérékoré,Questeur,Commission Santé,1954-09-17 00:00:00,Masculin,Doctorat,2,84.3,20000000,16,depute42@assemblee-guinee.gn
+AN-044,Bintou Camara Sow,RPG Arc-en-Ciel,Faranah,Kankan,Questeur,Commission Santé,1958-12-28 00:00:00,Masculin,Baccalauréat,3,45.0,20000000,11,depute43@assemblee-guinee.gn
+AN-045,Sékou Koundouno,UFDG,Dalaba,Kankan,Questeur,Commission des Finances,1987-01-30 00:00:00,Masculin,Baccalauréat,3,76.2,15000000,19,depute44@assemblee-guinee.gn
+AN-046,Hadja Mariama Sylla,UPR,Boffa,Kindia,Vice-Président,Commission des Lois,1979-08-20 00:00:00,Masculin,Master,2,54.7,20000000,3,depute45@assemblee-guinee.gn
+AN-047,Mamadou Alpha Diallo,UFDG,Macenta,Boké,Secrétaire Général,Commission des Finances,1992-05-19 00:00:00,Masculin,Baccalauréat,4,63.4,20000000,8,depute46@assemblee-guinee.gn
+AN-048,Sékou Koundouno,UFDG,Nzérékoré,Faranah,Vice-Président,Commission des Lois,1959-01-08 00:00:00,Masculin,Master,2,57.3,8000000,5,depute47@assemblee-guinee.gn
+AN-049,Fatoumata Bah Kourouma,UPR,Macenta,Kindia,Vice-Président,Commission Agriculture,1962-05-02 00:00:00,Masculin,Master,2,61.3,15000000,15,depute48@assemblee-guinee.gn
+AN-050,Sékou Koundouno,PEDN,Lélouma,Boké,Député Ordinaire,Commission Agriculture,1950-06-19 00:00:00,Masculin,Baccalauréat,1,83.1,10000000,1,depute49@assemblee-guinee.gn
+AN-051,Cellou Dalein Diallo,RPG Arc-en-Ciel,Macenta,Kankan,Questeur,Commission Agriculture,15/06/1970,Masculin,Baccalauréat,1,57.8,8000000,7,depute50@assemblee-guinee.gn
+AN-052,Fatoumata Bah Kourouma,UFR,Coyah,Boké,Vice-Président,Commission des Finances,22-03-1958,Masculin,Licence,4,74.0,15000000,10,depute51@assemblee-guinee.gn
+AN-053,Sékou Koundouno,Indépendant,Forécariah,Mamou,Député Ordinaire,Commission des Finances,Juin 1972,Masculin,Master,3,68.6,8000000,12,depute52@assemblee-guinee.gn
+AN-054,Ibrahima Sory Barry,Indépendant,Kankan,Conakry,Président,Commission des Finances,,Masculin,Baccalauréat,2,79.8,10000000,16,depute53@assemblee-guinee.gn
+AN-055,Mamadou Alpha Diallo,UFR,Nzérékoré,Conakry,Député Ordinaire,Commission Santé,1967-11-23 00:00:00,Masculin,Baccalauréat,4,96.2,10000000,7,depute54@assemblee-guinee.gn
+AN-056,Sékou Koundouno,PEDN,Mamou,Labé,Président,Commission des Finances,1975-10-09 00:00:00,Masculin,Baccalauréat,1,84.0,15000000,17,depute55@assemblee-guinee.gn
+AN-057,Sékou Koundouno,UPR,Dalaba,Nzérékoré,Président,Commission Santé,1978-10-25 00:00:00,Masculin,Licence,2,52.9,10000000,17,depute56@assemblee-guinee.gn
+AN-058,Ibrahima Sory Barry,Indépendant,Kissidougou,Kankan,Président,Commission Agriculture,1975-08-10 00:00:00,Masculin,Master,3,41.9,8000000,13,depute57@assemblee-guinee.gn
+AN-059,Oumar Baldé Diallo,UFDG,Dubréka,Kankan,Président,Commission des Finances,1955-04-23 00:00:00,Masculin,Master,1,55.7,10000000,14,depute58@assemblee-guinee.gn
+AN-060,Oumar Baldé Diallo,Indépendant,Dubréka,Mamou,Questeur,Commission Santé,1958-01-10 00:00:00,Masculin,Doctorat,1,75.7,8000000,5,depute59@assemblee-guinee.gn
+AN-060,Ibrahima Sory Barry,RPG Arc-en-Ciel,Lélouma,Mamou,Vice-Président,Commission Agriculture,1970-11-01 00:00:00,Masculin,Licence,1,43.1,8000000,10,depute60@assemblee-guinee.gn
+AN-062,Ibrahima Sory Barry,RPG Arc-en-Ciel,Macenta,Nzérékoré,Vice-Président,Commission Agriculture,1998-01-04 00:00:00,Masculin,Licence,4,69.8,10000000,12,depute61@assemblee-guinee.gn
+AN-063,Fatoumata Bah Kourouma,UFR,Macenta,Faranah,Président,Commission des Finances,1953-05-07 00:00:00,Masculin,Master,3,75.8,15000000,0,depute62@assemblee-guinee.gn
+AN-064,Oumar Baldé Diallo,PEDN,Lélouma,Boké,Vice-Président,Commission des Lois,1965-09-15 00:00:00,Masculin,Doctorat,2,60.1,20000000,5,depute63@assemblee-guinee.gn
+AN-065,Mamadou Alpha Diallo,GPC,Coyah,Labé,Président,Commission des Lois,1987-06-29 00:00:00,Masculin,Doctorat,4,86.3,10000000,8,depute64@assemblee-guinee.gn
+AN-066,Hadja Mariama Sylla,GPC,Kindia,Mamou,Vice-Président,Commission Agriculture,1965-10-09 00:00:00,Masculin,Master,4,46.4,8000000,7,depute65@assemblee-guinee.gn
+AN-067,Cellou Dalein Diallo,PEDN,Siguiri,Kindia,Député Ordinaire,Commission des Lois,1953-04-05 00:00:00,Masculin,Baccalauréat,4,44.5,8000000,10,depute66@assemblee-guinee.gn
+AN-068,Mamadou Alpha Diallo,Indépendant,Boké,Conakry,Questeur,Commission des Lois,1985-08-13 00:00:00,Masculin,Licence,1,83.7,10000000,18,depute67@assemblee-guinee.gn
+AN-069,Cellou Dalein Diallo,PEDN,Labé,Kankan,Secrétaire Général,Commission Santé,1994-06-11 00:00:00,Masculin,Doctorat,3,69.7,15000000,8,depute68@assemblee-guinee.gn
+AN-070,Mamadou Alpha Diallo,UPR,Kissidougou,Conakry,Président,Commission Santé,1966-09-19 00:00:00,Masculin,Baccalauréat,4,81.3,15000000,16,depute69@assemblee-guinee.gn
+AN-071,Sékou Koundouno,PEDN,Kankan,Mamou,Député Ordinaire,Commission Santé,1975-12-21 00:00:00,Masculin,Doctorat,2,66.1,8000000,11,depute70@assemblee-guinee.gn
+AN-072,Hadja Mariama Sylla,UPR,Kissidougou,Mamou,Député Ordinaire,Commission Agriculture,1953-05-12 00:00:00,Masculin,Baccalauréat,3,54.8,8000000,13,depute71@assemblee-guinee.gn
+AN-073,Bintou Camara Sow,Indépendant,Dubréka,Kindia,Questeur,Commission des Lois,1950-10-31 00:00:00,Masculin,Baccalauréat,2,89.1,15000000,14,depute72@assemblee-guinee.gn
+AN-074,Oumar Baldé Diallo,RPG Arc-en-Ciel,Kankan,Kindia,Questeur,Commission des Finances,1976-10-08 00:00:00,Masculin,Licence,3,88.0,20000000,15,depute73@assemblee-guinee.gn
+AN-075,Hadja Mariama Sylla,UFDG,Dubréka,Conakry,Président,Commission des Lois,1959-08-18 00:00:00,Masculin,Doctorat,2,81.7,10000000,19,depute74@assemblee-guinee.gn
+AN-076,Mamadou Alpha Diallo,UFR,Dalaba,Nzérékoré,Président,Commission Agriculture,1980-01-22 00:00:00,Masculin,Doctorat,1,56.3,8000000,0,depute75@assemblee-guinee.gn
+AN-077,Cellou Dalein Diallo,GPC,Kissidougou,Conakry,Député Ordinaire,Commission Santé,1975-07-13 00:00:00,Masculin,Baccalauréat,4,75.4,8000000,9,depute76@assemblee-guinee.gn
+AN-078,Hadja Mariama Sylla,RPG Arc-en-Ciel,Lélouma,Mamou,Député Ordinaire,Commission Agriculture,1990-10-06 00:00:00,Masculin,Master,2,61.7,15000000,7,depute77@assemblee-guinee.gn
+AN-079,Sékou Koundouno,PEDN,Forécariah,Conakry,Questeur,Commission Santé,1998-09-28 00:00:00,Masculin,Doctorat,3,45.5,10000000,17,depute78@assemblee-guinee.gn
+AN-080,Mamadou Alpha Diallo,PEDN,Kankan,Kankan,Président,Commission Agriculture,1997-01-14 00:00:00,Masculin,Licence,4,95.0,15000000,0,depute79@assemblee-guinee.gn
+AN-081,Sékou Koundouno,GPC,Nzérékoré,Nzérékoré,Président,Commission des Finances,1994-04-24 00:00:00,M,Master,4,48.2,10000000,1,depute80@assemblee-guinee.gn
+AN-082,Hadja Mariama Sylla,Indépendant,Labé,Mamou,Député Ordinaire,Commission Santé,1962-01-15 00:00:00,F,Doctorat,3,97.0,10000000,0,depute81@assemblee-guinee.gn
+AN-083,Fatoumata Bah Kourouma,UFR,Kindia,Mamou,Secrétaire Général,Commission Santé,1995-03-28 00:00:00,masculin,Licence,2,66.8,10000000,0,depute82@assemblee-guinee.gn
+AN-084,Sékou Koundouno,UFDG,Boké,Conakry,Député Ordinaire,Commission des Lois,1991-12-28 00:00:00,,Master,1,51.1,8000000,8,depute83@assemblee-guinee.gn
+AN-085,Bintou Camara Sow,UPR,Kindia,Boké,Secrétaire Général,Commission Agriculture,1974-06-24 00:00:00,FEMININ,Doctorat,1,72.5,20000000,12,depute84@assemblee-guinee.gn
+AN-086,Bintou Camara Sow,UPR,Kankan,Labé,Président,Commission des Lois,1967-04-20 00:00:00,Masculin,Licence,2,92.4,15000000,0,depute85@assemblee-guinee.gn
+AN-087,Oumar Baldé Diallo,Indépendant,Kissidougou,Mamou,Député Ordinaire,Commission Agriculture,1960-02-09 00:00:00,Masculin,Master,4,83.9,20000000,12,depute86@assemblee-guinee.gn
+AN-088,Bintou Camara Sow,GPC,Faranah,Faranah,Questeur,Commission des Finances,1979-09-01 00:00:00,Masculin,Doctorat,4,88.4,15000000,19,depute87@assemblee-guinee.gn
+AN-089,Sékou Koundouno,Indépendant,Kissidougou,Faranah,Vice-Président,Commission des Lois,1964-07-30 00:00:00,Masculin,Master,4,79.5,10000000,6,depute88@assemblee-guinee.gn
+AN-090,Ibrahima Sory Barry,UFDG,Boké,Mamou,Président,Commission Santé,1991-03-04 00:00:00,Masculin,Baccalauréat,4,81.5,8000000,1,depute89@assemblee-guinee.gn
+AN-090,Oumar Baldé Diallo,UPR,Dalaba,Labé,Président,Commission des Finances,1973-01-30 00:00:00,Féminin,Baccalauréat,2,91.0,20000000,5,depute90@assemblee-guinee.gn
+AN-092,Oumar Baldé Diallo,UFDG,Kankan,Boké,Député Ordinaire,Commission Agriculture,1966-09-15 00:00:00,Féminin,Master,4,55.0,8000000,6,depute91@assemblee-guinee.gn
+AN-093,Sékou Koundouno,PEDN,Dubréka,Mamou,Vice-Président,Commission Santé,1951-04-07 00:00:00,Féminin,Baccalauréat,3,69.4,15000000,13,depute92@assemblee-guinee.gn
+AN-094,Hadja Mariama Sylla,Indépendant,Dubréka,Kankan,Vice-Président,Commission Agriculture,1980-03-30 00:00:00,Féminin,Baccalauréat,4,53.3,8000000,17,depute93@assemblee-guinee.gn
+AN-095,Fatoumata Bah Kourouma,UPR,Dubréka,Labé,Vice-Président,Commission Santé,1976-06-20 00:00:00,Féminin,Master,1,99.3,8000000,14,depute94@assemblee-guinee.gn
+AN-096,Bintou Camara Sow,RPG Arc-en-Ciel,Boké,Labé,Député Ordinaire,Commission Agriculture,1967-05-01 00:00:00,Féminin,Baccalauréat,4,96.6,20000000,1,depute95@assemblee-guinee.gn
+AN-097,Fatoumata Bah Kourouma,UPR,Faranah,Conakry,Député Ordinaire,Commission Santé,1965-09-29 00:00:00,Féminin,Master,2,42.4,10000000,9,depute96@assemblee-guinee.gn
+AN-098,Bintou Camara Sow,RPG Arc-en-Ciel,Macenta,Boké,Secrétaire Général,Commission Agriculture,1986-05-19 00:00:00,Féminin,Master,1,82.3,8000000,11,depute97@assemblee-guinee.gn
+AN-099,Ibrahima Sory Barry,Indépendant,Nzérékoré,Kankan,Secrétaire Général,Commission des Lois,1988-05-15 00:00:00,Féminin,Baccalauréat,2,95.5,10000000,16,depute98@assemblee-guinee.gn
+AN-100,Hadja Mariama Sylla,UFDG,Boké,Nzérékoré,Secrétaire Général,Commission Santé,1996-03-24 00:00:00,Féminin,Doctorat,2,50.8,15000000,7,depute99@assemblee-guinee.gn
+AN-101,MAMADOU DIALLO,UFR,Boké,Conakry,Questeur,Commission Santé,1979-06-03 00:00:00,Féminin,Master,1,74.1,8000000,10,depute100@assemblee-guinee.gn
+AN-102,fatoumata bah,UFDG,Faranah,Faranah,Président,Commission des Lois,1957-10-13 00:00:00,Féminin,Master,2,94.9,20000000,2,depute101@assemblee-guinee.gn
+AN-103,,UFDG,Faranah,Kankan,Secrétaire Général,Commission Agriculture,1985-12-17 00:00:00,Féminin,Doctorat,2,42.0,15000000,5,depute102@assemblee-guinee.gn
+AN-104,N/A,UFR,Boffa,Faranah,Questeur,Commission Santé,1958-07-23 00:00:00,Féminin,Baccalauréat,4,81.8,15000000,8,depute103@assemblee-guinee.gn
+AN-105,,GPC,Kankan,Kankan,Questeur,Commission des Lois,1966-07-30 00:00:00,Féminin,Licence,3,57.8,20000000,5,depute104@assemblee-guinee.gn
+AN-106,Hadja Mariama Sylla,UFDG,Lélouma,Kankan,Député Ordinaire,Commission Agriculture,1962-08-13 00:00:00,Féminin,Doctorat,2,95.5,8000000,8,depute105@assemblee-guinee.gn
+AN-107,Oumar Baldé Diallo,UFR,Faranah,Boké,Vice-Président,Commission Santé,1992-11-01 00:00:00,Féminin,Licence,2,98.3,8000000,6,depute106@assemblee-guinee.gn
+AN-108,Bintou Camara Sow,Indépendant,Macenta,Labé,Vice-Président,Commission Santé,1979-01-12 00:00:00,Féminin,Baccalauréat,2,96.7,15000000,8,depute107@assemblee-guinee.gn
+AN-109,Ibrahima Sory Barry,UFR,Lélouma,Kankan,Secrétaire Général,Commission Agriculture,1972-04-03 00:00:00,Féminin,Master,4,68.5,8000000,17,depute108@assemblee-guinee.gn
+AN-110,Oumar Baldé Diallo,UPR,Macenta,Boké,Président,Commission des Lois,1950-08-12 00:00:00,Féminin,Master,3,91.7,10000000,11,depute109@assemblee-guinee.gn
+AN-111,Sékou Koundouno,rpg,Coyah,Nzérékoré,Président,Commission Santé,1973-05-25 00:00:00,Féminin,Baccalauréat,1,90.7,20000000,7,depute110@assemblee-guinee.gn
+AN-112,Oumar Baldé Diallo,UFDG ,Kissidougou,Mamou,Président,Commission Agriculture,1984-05-30 00:00:00,Féminin,Baccalauréat,4,59.1,10000000,7,depute111@assemblee-guinee.gn
+AN-113,Mamadou Alpha Diallo,indépendant,Faranah,Mamou,Questeur,Commission Santé,1971-02-17 00:00:00,Féminin,Baccalauréat,4,89.7,8000000,17,depute112@assemblee-guinee.gn
+AN-114,Sékou Koundouno,,Kindia,Labé,Questeur,Commission Agriculture,1990-01-29 00:00:00,Féminin,Baccalauréat,3,42.2,15000000,19,depute113@assemblee-guinee.gn
+AN-115,Bintou Camara Sow,Indépendant,Siguiri,Boké,Questeur,Commission Santé,1973-12-14 00:00:00,Féminin,Baccalauréat,3,75.8,20000000,14,depute114@assemblee-guinee.gn
+AN-116,Hadja Mariama Sylla,UFR,Lélouma,Nzérékoré,député,Commission des Finances,1979-07-29 00:00:00,Féminin,Baccalauréat,4,53.8,8000000,6,depute115@assemblee-guinee.gn
+AN-117,Mamadou Alpha Diallo,UFDG,Coyah,Conakry,PRESIDENT,Commission des Lois,1977-02-02 00:00:00,Féminin,Baccalauréat,1,47.2,8000000,10,depute116@assemblee-guinee.gn
+AN-118,Fatoumata Bah Kourouma,GPC,Macenta,Kankan,Président,Finance,1951-01-10 00:00:00,Féminin,Master,4,44.6,15000000,19,depute117@assemblee-guinee.gn
+AN-119,Bintou Camara Sow,UFR,Labé,Kankan,Président,commission des lois,1973-06-19 00:00:00,Féminin,Licence,3,81.8,15000000,15,depute118@assemblee-guinee.gn
+AN-120,Sékou Koundouno,Indépendant,Mamou,Boké,Vice-Président,Commission Agriculture,1982-04-04 00:00:00,Féminin,Licence,-1,60.4,10000000,3,depute119@assemblee-guinee.gn
+,Ibrahima Sory Barry,Indépendant,Dubréka,Kankan,Président,Commission des Lois,1971-03-15 00:00:00,Féminin,Master,3,83.5,20000000,200,depute120@assemblee-guinee.gn
+,Mamadou Alpha Diallo,RPG Arc-en-Ciel,Macenta,Mamou,Questeur,Commission Agriculture,1955-07-29 00:00:00,Féminin,Doctorat,1,43.9,20000000,2,depute121@assemblee-guinee.gn
+AN200,Ibrahima Sory Barry,Indépendant,Boffa,Labé,Questeur,Commission Santé,1960-08-09 00:00:00,Féminin,Licence,2,58.9,15000000,8,depute122@assemblee-guinee.gn
+an-124,Oumar Baldé Diallo,GPC,Kankan,Mamou,Secrétaire Général,Commission des Finances,1991-10-03 00:00:00,Féminin,Doctorat,3,72.4,10000000,9,depute123@assemblee-guinee.gn
+AN-125,Mamadou Alpha Diallo,UFDG,Boké,Faranah,Député Ordinaire,Commission Agriculture,1977-07-11 00:00:00,Féminin,Master,3,87.4,20000000,13,depute124@assemblee-guinee.gn
+AN-126,Ibrahima Sory Barry,Indépendant,Mamou,Kindia,Président,Commission Agriculture,1964-04-30 00:00:00,Féminin,Doctorat,4,59.1,15000000,10,depute125@assemblee-guinee.gn
+AN-127,Fatoumata Bah Kourouma,Indépendant,Dubréka,Nzérékoré,Député Ordinaire,Commission des Lois,1986-05-16 00:00:00,Féminin,Master,3,77.6,8000000,17,depute126@assemblee-guinee.gn
+AN-128,Cellou Dalein Diallo,UFDG,Kindia,Faranah,Président,Commission Santé,1995-01-31 00:00:00,Féminin,Baccalauréat,3,93.2,20000000,11,depute127@assemblee-guinee.gn
+AN-129,Sékou Koundouno,UFDG,Dalaba,Kindia,Vice-Président,Commission des Lois,1977-11-25 00:00:00,Féminin,Baccalauréat,2,77.0,10000000,11,depute128@assemblee-guinee.gn
+AN-130,Sékou Koundouno,GPC,Coyah,Mamou,Vice-Président,Commission Santé,1960-07-14 00:00:00,Féminin,Licence,3,54.0,10000000,12,depute129@assemblee-guinee.gn
+AN-131,Bintou Camara Sow,Indépendant,,Conakry,Député Ordinaire,Commission des Lois,1976-06-20 00:00:00,Féminin,Licence,2,41.5,10000000,12,depute130@assemblee-guinee.gn
+AN-132,Mamadou Alpha Diallo,GPC,N/A,Labé,Questeur,Commission Agriculture,1982-12-22 00:00:00,Féminin,Doctorat,2,92.2,8000000,18,depute131@assemblee-guinee.gn
+AN-133,Ibrahima Sory Barry,Indépendant,Conakry I,Kankan,Secrétaire Général,Commission Agriculture,1969-10-24 00:00:00,Féminin,Doctorat,2,41.3,20000000,18,depute132@assemblee-guinee.gn
+AN-134,Oumar Baldé Diallo,UFR,Conakry-I,Conakry,Président,Commission des Finances,1969-08-29 00:00:00,Féminin,Licence,2,92.5,20000000,13,depute133@assemblee-guinee.gn
+AN-135,Sékou Koundouno,UPR,Siguiri,Kindia,Président,Commission Agriculture,1961-12-25 00:00:00,Féminin,Baccalauréat,1,71.7,8000000,3,depute134@assemblee-guinee.gn
+AN-136,Sékou Koundouno,Indépendant,Dalaba,Mamou,Secrétaire Général,Commission Agriculture,1992-11-25 00:00:00,Féminin,Master,4,150.0,20000000,12,depute135@assemblee-guinee.gn
+AN-137,Oumar Baldé Diallo,RPG Arc-en-Ciel,Siguiri,Mamou,Député Ordinaire,Commission Agriculture,1963-09-29 00:00:00,Féminin,Baccalauréat,1,-10.0,8000000,7,depute136@assemblee-guinee.gn
+AN-138,Fatoumata Bah Kourouma,UPR,Macenta,Nzérékoré,Député Ordinaire,Commission Agriculture,1990-10-26 00:00:00,Féminin,Licence,3,,8000000,18,depute137@assemblee-guinee.gn
+AN-139,Ibrahima Sory Barry,UPR,Dubréka,Mamou,Président,Commission des Finances,1983-07-09 00:00:00,Féminin,Master,1,61.0,8000000,11,depute138@assemblee-guinee.gn
+AN-140,Sékou Koundouno,RPG Arc-en-Ciel,Boké,Faranah,Vice-Président,Commission Santé,1987-04-23 00:00:00,Féminin,Doctorat,1,86.0,10000000,17,depute139@assemblee-guinee.gn
+AN-141,Bintou Camara Sow,RPG Arc-en-Ciel,Dalaba,Labé,Secrétaire Général,Commission des Finances,1999-04-11 00:00:00,Féminin,Licence,3,64.1,10 000 000,5,depute140@assemblee-guinee.gn
+AN-142,Sékou Koundouno,RPG Arc-en-Ciel,Faranah,Conakry,Président,Commission des Finances,1992-03-29 00:00:00,Féminin,Baccalauréat,3,68.8,-500000,17,depute141@assemblee-guinee.gn
+AN-143,Hadja Mariama Sylla,GPC,Macenta,Mamou,Vice-Président,Commission des Lois,1998-03-23 00:00:00,Féminin,Doctorat,3,77.7,,18,depute142@assemblee-guinee.gn
+AN-144,Cellou Dalein Diallo,UPR,Kankan,Mamou,Député Ordinaire,Commission Santé,1969-08-05 00:00:00,Féminin,Doctorat,1,92.4,0,4,depute143@assemblee-guinee.gn
+AN-145,Fatoumata Bah Kourouma,Indépendant,Faranah,Kindia,Vice-Président,Commission des Lois,1972-03-14 00:00:00,Féminin,Licence,1,99.0,8000000,8,depute144@assemblee-guinee.gn
+AN-146,Mamadou Alpha Diallo,UFR,Boffa,Nzérékoré,Questeur,Commission des Finances,1957-05-06 00:00:00,Féminin,Baccalauréat,3,86.1,15000000,2,depute@gmail
+AN-147,Ibrahima Sory Barry,GPC,Nzérékoré,Mamou,Président,Commission Agriculture,1997-02-22 00:00:00,Féminin,Licence,4,65.1,10000000,9,invalide@
+AN-148,Oumar Baldé Diallo,UFDG,Faranah,Mamou,Secrétaire Général,Commission Santé,1990-01-30 00:00:00,Féminin,Master,4,65.3,15000000,18,
+AN-149,Bintou Camara Sow,UPR,Kissidougou,Kankan,Vice-Président,Commission Agriculture,1997-05-21 00:00:00,Féminin,Master,2,84.3,20000000,2,pas_email
+AN-150,Fatoumata Bah Kourouma,Indépendant,Labé,Mamou,Député Ordinaire,Commission des Finances,1982-06-16 00:00:00,Féminin,Doctorat,3,54.3,20000000,14,depute149@assemblee-guinee.gn

@@ -1,0 +1,146 @@
+ID_Depute,Nom_Complet,Parti_Politique,Circonscription,Region,Fonction,Commission,Date_Naissance,Genre,Niveau_Education,Nb_Mandats,Taux_Presence_Pct,Salaire_Mensuel_GNF,Nb_Projets_Loi_Deposes,Adresse_Email,Age,Flag_Outlier_Projets,Flag_Outlier_Salaire,Indice_Productivite,Tranche_Age
+AN-001,Ibrahima Sory Barry,UFR,Siguiri,Kindia,Député Ordinaire,Commission Des Lois,1993-06-09,Masculin,Licence,2,96.9,15000000.0,13,depute0@assemblee-guinee.gn,31.0,False,False,12.6,< 40 ans
+AN-002,Mamadou Alpha Diallo,UPR,Coyah,Kindia,Secrétaire Général,Commission Agriculture,1967-04-02,Masculin,Licence,4,85.8,8000000.0,19,depute1@assemblee-guinee.gn,57.0,False,False,16.3,> 55 ans
+AN-003,Hadja Mariama Sylla,UFR,Macenta,Conakry,Secrétaire Général,Commission Santé,1972-02-12,Masculin,Doctorat,3,48.4,10000000.0,10,depute2@assemblee-guinee.gn,52.0,False,False,4.84,40-55 ans
+AN-004,Oumar Baldé Diallo,GPC,Lélouma,Mamou,Questeur,Commission Agriculture,1975-01-12,Masculin,Master,1,92.1,20000000.0,2,depute3@assemblee-guinee.gn,50.0,False,False,1.84,40-55 ans
+AN-005,Ibrahima Sory Barry,PEDN,Lélouma,Boké,Questeur,Commission Des Lois,1976-10-12,Masculin,Master,1,69.2,10000000.0,16,depute4@assemblee-guinee.gn,48.0,False,False,11.07,40-55 ans
+AN-006,Oumar Baldé Diallo,UFDG,Macenta,Boké,Député Ordinaire,Commission Des Finances,1970-03-05,Masculin,Baccalauréat,1,93.7,10000000.0,11,depute5@assemblee-guinee.gn,54.0,False,False,10.31,40-55 ans
+AN-007,Oumar Baldé Diallo,INDEPENDANT,Mamou,Faranah,Secrétaire Général,Commission Santé,1976-09-13,Masculin,Doctorat,2,88.0,20000000.0,14,depute6@assemblee-guinee.gn,48.0,False,False,12.32,40-55 ans
+AN-008,Mamadou Alpha Diallo,UFR,Kankan,Nzérékoré,Secrétaire Général,Commission Des Finances,1975-12-06,Masculin,Baccalauréat,4,65.5,10000000.0,15,depute7@assemblee-guinee.gn,49.0,False,False,9.82,40-55 ans
+AN-009,Fatoumata Bah Kourouma,GPC,Lélouma,Kindia,Secrétaire Général,Commission Des Finances,1968-08-06,Masculin,Baccalauréat,3,41.3,10000000.0,4,depute8@assemblee-guinee.gn,56.0,False,False,1.65,> 55 ans
+AN-010,Mamadou Alpha Diallo,PEDN,Nzérékoré,Mamou,Secrétaire Général,Commission Agriculture,1993-11-14,Masculin,Master,4,56.1,8000000.0,19,depute9@assemblee-guinee.gn,31.0,False,False,10.66,< 40 ans
+AN-011,Hadja Mariama Sylla,UFDG,Forécariah,Nzérékoré,Député Ordinaire,Commission Des Lois,1978-06-11,Masculin,Doctorat,4,72.5,8000000.0,5,depute10@assemblee-guinee.gn,46.0,False,False,3.62,40-55 ans
+AN-012,Cellou Dalein Diallo,RPG ARC-EN-CIEL,Dubréka,Kindia,Questeur,Commission Des Finances,1993-01-17,Masculin,Licence,4,78.0,20000000.0,18,depute11@assemblee-guinee.gn,31.0,False,False,14.04,< 40 ans
+AN-013,Ibrahima Sory Barry,UFDG,Boffa,Nzérékoré,Questeur,Commission Santé,1981-04-17,Masculin,Baccalauréat,1,55.5,8000000.0,4,depute12@assemblee-guinee.gn,43.0,False,False,2.22,40-55 ans
+AN-014,Bintou Camara Sow,UPR,Nzérékoré,Conakry,Président,Commission Agriculture,1974-07-14,Masculin,Licence,3,48.4,8000000.0,2,depute13@assemblee-guinee.gn,50.0,False,False,0.97,40-55 ans
+AN-015,Fatoumata Bah Kourouma,RPG ARC-EN-CIEL,Siguiri,Nzérékoré,Questeur,Commission Santé,1975-10-27,Masculin,Doctorat,3,90.1,10000000.0,0,depute14@assemblee-guinee.gn,49.0,False,False,0.0,40-55 ans
+AN-016,Hadja Mariama Sylla,PEDN,Macenta,Boké,Secrétaire Général,Commission Des Finances,1960-12-07,Masculin,Baccalauréat,4,99.1,15000000.0,5,depute15@assemblee-guinee.gn,64.0,False,False,4.96,> 55 ans
+AN-017,Cellou Dalein Diallo,UFDG,Nzérékoré,Kankan,Vice-Président,Commission Santé,1998-09-25,Masculin,Licence,1,71.5,8000000.0,14,depute16@assemblee-guinee.gn,26.0,False,False,10.01,< 40 ans
+AN-018,Hadja Mariama Sylla,GPC,Dalaba,Nzérékoré,Secrétaire Général,Commission Agriculture,1984-01-24,Masculin,Licence,1,50.3,15000000.0,1,depute17@assemblee-guinee.gn,40.0,False,False,0.5,< 40 ans
+AN-019,Fatoumata Bah Kourouma,PEDN,Faranah,Conakry,Secrétaire Général,Commission Agriculture,1985-05-25,Masculin,Master,3,56.3,8000000.0,2,depute18@assemblee-guinee.gn,39.0,False,False,1.13,< 40 ans
+AN-020,Mamadou Alpha Diallo,RPG ARC-EN-CIEL,Boké,Nzérékoré,Questeur,Commission Des Lois,1980-12-18,Masculin,Doctorat,1,41.1,8000000.0,16,depute19@assemblee-guinee.gn,44.0,False,False,6.58,40-55 ans
+AN-021,Cellou Dalein Diallo,UPR,Faranah,Labé,Président,Commission Santé,1963-02-21,Masculin,Doctorat,1,94.9,20000000.0,11,depute20@assemblee-guinee.gn,61.0,False,False,10.44,> 55 ans
+AN-022,Bintou Camara Sow,GPC,Faranah,Conakry,Député Ordinaire,Commission Agriculture,1976-01-22,Masculin,Doctorat,1,47.1,20000000.0,17,depute21@assemblee-guinee.gn,48.0,False,False,8.01,40-55 ans
+AN-023,Oumar Baldé Diallo,UPR,Kissidougou,Kankan,Vice-Président,Commission Agriculture,1953-10-10,Masculin,Baccalauréat,2,74.6,20000000.0,14,depute22@assemblee-guinee.gn,71.0,False,False,10.44,> 55 ans
+AN-024,Fatoumata Bah Kourouma,UFR,Kankan,Labé,Vice-Président,Commission Des Lois,1975-10-22,Masculin,Master,4,56.4,15000000.0,11,depute23@assemblee-guinee.gn,49.0,False,False,6.2,40-55 ans
+AN-025,Fatoumata Bah Kourouma,GPC,Boké,Conakry,Président,Commission Agriculture,1957-02-02,Masculin,Baccalauréat,3,73.3,10000000.0,15,depute24@assemblee-guinee.gn,67.0,False,False,11.0,> 55 ans
+AN-026,Oumar Baldé Diallo,UFR,Kissidougou,Mamou,Secrétaire Général,Commission Des Finances,1981-01-27,Masculin,Doctorat,3,79.1,8000000.0,7,depute25@assemblee-guinee.gn,43.0,False,False,5.54,40-55 ans
+AN-027,Mamadou Alpha Diallo,GPC,Kindia,Kindia,Député Ordinaire,Commission Santé,1989-09-08,Masculin,Baccalauréat,2,89.8,8000000.0,13,depute26@assemblee-guinee.gn,35.0,False,False,11.67,< 40 ans
+AN-028,Cellou Dalein Diallo,RPG ARC-EN-CIEL,Faranah,Conakry,Député Ordinaire,Commission Des Lois,1973-01-03,Masculin,Licence,4,52.4,8000000.0,16,depute27@assemblee-guinee.gn,52.0,False,False,8.38,40-55 ans
+AN-029,Ibrahima Sory Barry,INDEPENDANT,Mamou,Kankan,Député Ordinaire,Commission Des Finances,1992-12-24,Masculin,Baccalauréat,3,40.7,15000000.0,7,depute28@assemblee-guinee.gn,32.0,False,False,2.85,< 40 ans
+AN-030,Hadja Mariama Sylla,INDEPENDANT,Nzérékoré,Faranah,Questeur,Commission Des Finances,1969-03-13,Masculin,Baccalauréat,1,48.2,20000000.0,14,depute29@assemblee-guinee.gn,55.0,False,False,6.75,40-55 ans
+AN-032,Mamadou Alpha Diallo,UFR,Labé,Conakry,Vice-Président,Commission Des Lois,1998-04-27,Masculin,Licence,1,92.4,15000000.0,17,depute31@assemblee-guinee.gn,26.0,False,False,15.71,< 40 ans
+AN-033,Sékou Koundouno,UPR,Nzérékoré,Kindia,Vice-Président,Commission Agriculture,1974-04-29,Masculin,Doctorat,2,75.8,20000000.0,19,depute32@assemblee-guinee.gn,50.0,False,False,14.4,40-55 ans
+AN-034,Cellou Dalein Diallo,UFDG,Mamou,Nzérékoré,Secrétaire Général,Commission Des Lois,1974-05-15,Masculin,Licence,1,76.0,15000000.0,6,depute33@assemblee-guinee.gn,50.0,False,False,4.56,40-55 ans
+AN-035,Bintou Camara Sow,GPC,Boké,Conakry,Vice-Président,Commission Agriculture,1962-04-26,Masculin,Licence,3,79.9,10000000.0,2,depute34@assemblee-guinee.gn,62.0,False,False,1.6,> 55 ans
+AN-036,Ibrahima Sory Barry,GPC,Kindia,Labé,Questeur,Commission Santé,1959-10-20,Masculin,Licence,3,50.5,20000000.0,11,depute35@assemblee-guinee.gn,65.0,False,False,5.56,> 55 ans
+AN-037,Fatoumata Bah Kourouma,GPC,Dubréka,Kankan,Député Ordinaire,Commission Santé,1971-06-20,Masculin,Doctorat,3,94.9,15000000.0,2,depute36@assemblee-guinee.gn,53.0,False,False,1.9,40-55 ans
+AN-038,Sékou Koundouno,GPC,Lélouma,Boké,Vice-Président,Commission Des Finances,1971-10-02,Masculin,Licence,2,65.1,10000000.0,19,depute37@assemblee-guinee.gn,53.0,False,False,12.37,40-55 ans
+AN-039,Fatoumata Bah Kourouma,UFDG,Kankan,Boké,Questeur,Commission Des Finances,1954-07-22,Masculin,Master,2,63.0,8000000.0,13,depute38@assemblee-guinee.gn,70.0,False,False,8.19,> 55 ans
+AN-040,Mamadou Alpha Diallo,UPR,Siguiri,Kankan,Député Ordinaire,Commission Des Finances,1997-08-23,Masculin,Master,4,71.1,10000000.0,14,depute39@assemblee-guinee.gn,27.0,False,False,9.95,< 40 ans
+AN-041,Bintou Camara Sow,UFR,Mamou,Faranah,Secrétaire Général,Commission Santé,1970-03-31,Masculin,Master,3,42.8,8000000.0,13,depute40@assemblee-guinee.gn,54.0,False,False,5.56,40-55 ans
+AN-042,Oumar Baldé Diallo,INDEPENDANT,Boffa,Kankan,Secrétaire Général,Commission Agriculture,1970-11-21,Masculin,Master,1,50.0,15000000.0,6,depute41@assemblee-guinee.gn,54.0,False,False,3.0,40-55 ans
+AN-043,Mamadou Alpha Diallo,UFDG,Faranah,Nzérékoré,Questeur,Commission Santé,1954-09-17,Masculin,Doctorat,2,84.3,20000000.0,16,depute42@assemblee-guinee.gn,70.0,False,False,13.49,> 55 ans
+AN-044,Bintou Camara Sow,RPG ARC-EN-CIEL,Faranah,Kankan,Questeur,Commission Santé,1958-12-28,Masculin,Baccalauréat,3,45.0,20000000.0,11,depute43@assemblee-guinee.gn,66.0,False,False,4.95,> 55 ans
+AN-045,Sékou Koundouno,UFDG,Dalaba,Kankan,Questeur,Commission Des Finances,1987-01-30,Masculin,Baccalauréat,3,76.2,15000000.0,19,depute44@assemblee-guinee.gn,37.0,False,False,14.48,< 40 ans
+AN-046,Hadja Mariama Sylla,UPR,Boffa,Kindia,Vice-Président,Commission Des Lois,1979-08-20,Masculin,Master,2,54.7,20000000.0,3,depute45@assemblee-guinee.gn,45.0,False,False,1.64,40-55 ans
+AN-047,Mamadou Alpha Diallo,UFDG,Macenta,Boké,Secrétaire Général,Commission Des Finances,1992-05-19,Masculin,Baccalauréat,4,63.4,20000000.0,8,depute46@assemblee-guinee.gn,32.0,False,False,5.07,< 40 ans
+AN-048,Sékou Koundouno,UFDG,Nzérékoré,Faranah,Vice-Président,Commission Des Lois,1959-01-08,Masculin,Master,2,57.3,8000000.0,5,depute47@assemblee-guinee.gn,66.0,False,False,2.86,> 55 ans
+AN-049,Fatoumata Bah Kourouma,UPR,Macenta,Kindia,Vice-Président,Commission Agriculture,1962-05-02,Masculin,Master,2,61.3,15000000.0,15,depute48@assemblee-guinee.gn,62.0,False,False,9.2,> 55 ans
+AN-050,Sékou Koundouno,PEDN,Lélouma,Boké,Député Ordinaire,Commission Agriculture,1950-06-19,Masculin,Baccalauréat,1,83.1,10000000.0,1,depute49@assemblee-guinee.gn,74.0,False,False,0.83,> 55 ans
+AN-051,Cellou Dalein Diallo,RPG ARC-EN-CIEL,Macenta,Kankan,Questeur,Commission Agriculture,1970-06-15,Masculin,Baccalauréat,1,57.8,8000000.0,7,depute50@assemblee-guinee.gn,54.0,False,False,4.05,40-55 ans
+AN-052,Fatoumata Bah Kourouma,UFR,Coyah,Boké,Vice-Président,Commission Des Finances,1958-03-22,Masculin,Licence,4,74.0,15000000.0,10,depute51@assemblee-guinee.gn,66.0,False,False,7.4,> 55 ans
+AN-053,Sékou Koundouno,INDEPENDANT,Forécariah,Mamou,Député Ordinaire,Commission Des Finances,,Masculin,Master,3,68.6,8000000.0,12,depute52@assemblee-guinee.gn,,False,False,8.23,
+AN-054,Ibrahima Sory Barry,INDEPENDANT,Kankan,Conakry,Président,Commission Des Finances,,Masculin,Baccalauréat,2,79.8,10000000.0,16,depute53@assemblee-guinee.gn,,False,False,12.77,
+AN-055,Mamadou Alpha Diallo,UFR,Nzérékoré,Conakry,Député Ordinaire,Commission Santé,1967-11-23,Masculin,Baccalauréat,4,96.2,10000000.0,7,depute54@assemblee-guinee.gn,57.0,False,False,6.73,> 55 ans
+AN-056,Sékou Koundouno,PEDN,Mamou,Labé,Président,Commission Des Finances,1975-10-09,Masculin,Baccalauréat,1,84.0,15000000.0,17,depute55@assemblee-guinee.gn,49.0,False,False,14.28,40-55 ans
+AN-057,Sékou Koundouno,UPR,Dalaba,Nzérékoré,Président,Commission Santé,1978-10-25,Masculin,Licence,2,52.9,10000000.0,17,depute56@assemblee-guinee.gn,46.0,False,False,8.99,40-55 ans
+AN-058,Ibrahima Sory Barry,INDEPENDANT,Kissidougou,Kankan,Président,Commission Agriculture,1975-08-10,Masculin,Master,3,41.9,8000000.0,13,depute57@assemblee-guinee.gn,49.0,False,False,5.45,40-55 ans
+AN-059,Oumar Baldé Diallo,UFDG,Dubréka,Kankan,Président,Commission Des Finances,1955-04-23,Masculin,Master,1,55.7,10000000.0,14,depute58@assemblee-guinee.gn,69.0,False,False,7.8,> 55 ans
+AN-060,Oumar Baldé Diallo,INDEPENDANT,Dubréka,Mamou,Questeur,Commission Santé,1958-01-10,Masculin,Doctorat,1,75.7,8000000.0,5,depute59@assemblee-guinee.gn,67.0,False,False,3.78,> 55 ans
+AN-062,Ibrahima Sory Barry,RPG ARC-EN-CIEL,Macenta,Nzérékoré,Vice-Président,Commission Agriculture,1998-01-04,Masculin,Licence,4,69.8,10000000.0,12,depute61@assemblee-guinee.gn,27.0,False,False,8.38,< 40 ans
+AN-063,Fatoumata Bah Kourouma,UFR,Macenta,Faranah,Président,Commission Des Finances,1953-05-07,Masculin,Master,3,75.8,15000000.0,0,depute62@assemblee-guinee.gn,71.0,False,False,0.0,> 55 ans
+AN-064,Oumar Baldé Diallo,PEDN,Lélouma,Boké,Vice-Président,Commission Des Lois,1965-09-15,Masculin,Doctorat,2,60.1,20000000.0,5,depute63@assemblee-guinee.gn,59.0,False,False,3.0,> 55 ans
+AN-065,Mamadou Alpha Diallo,GPC,Coyah,Labé,Président,Commission Des Lois,1987-06-29,Masculin,Doctorat,4,86.3,10000000.0,8,depute64@assemblee-guinee.gn,37.0,False,False,6.9,< 40 ans
+AN-066,Hadja Mariama Sylla,GPC,Kindia,Mamou,Vice-Président,Commission Agriculture,1965-10-09,Masculin,Master,4,46.4,8000000.0,7,depute65@assemblee-guinee.gn,59.0,False,False,3.25,> 55 ans
+AN-067,Cellou Dalein Diallo,PEDN,Siguiri,Kindia,Député Ordinaire,Commission Des Lois,1953-04-05,Masculin,Baccalauréat,4,44.5,8000000.0,10,depute66@assemblee-guinee.gn,71.0,False,False,4.45,> 55 ans
+AN-068,Mamadou Alpha Diallo,INDEPENDANT,Boké,Conakry,Questeur,Commission Des Lois,1985-08-13,Masculin,Licence,1,83.7,10000000.0,18,depute67@assemblee-guinee.gn,39.0,False,False,15.07,< 40 ans
+AN-069,Cellou Dalein Diallo,PEDN,Labé,Kankan,Secrétaire Général,Commission Santé,1994-06-11,Masculin,Doctorat,3,69.7,15000000.0,8,depute68@assemblee-guinee.gn,30.0,False,False,5.58,< 40 ans
+AN-070,Mamadou Alpha Diallo,UPR,Kissidougou,Conakry,Président,Commission Santé,1966-09-19,Masculin,Baccalauréat,4,81.3,15000000.0,16,depute69@assemblee-guinee.gn,58.0,False,False,13.01,> 55 ans
+AN-071,Sékou Koundouno,PEDN,Kankan,Mamou,Député Ordinaire,Commission Santé,1975-12-21,Masculin,Doctorat,2,66.1,8000000.0,11,depute70@assemblee-guinee.gn,49.0,False,False,7.27,40-55 ans
+AN-072,Hadja Mariama Sylla,UPR,Kissidougou,Mamou,Député Ordinaire,Commission Agriculture,1953-05-12,Masculin,Baccalauréat,3,54.8,8000000.0,13,depute71@assemblee-guinee.gn,71.0,False,False,7.12,> 55 ans
+AN-073,Bintou Camara Sow,INDEPENDANT,Dubréka,Kindia,Questeur,Commission Des Lois,1950-10-31,Masculin,Baccalauréat,2,89.1,15000000.0,14,depute72@assemblee-guinee.gn,74.0,False,False,12.47,> 55 ans
+AN-074,Oumar Baldé Diallo,RPG ARC-EN-CIEL,Kankan,Kindia,Questeur,Commission Des Finances,1976-10-08,Masculin,Licence,3,88.0,20000000.0,15,depute73@assemblee-guinee.gn,48.0,False,False,13.2,40-55 ans
+AN-075,Hadja Mariama Sylla,UFDG,Dubréka,Conakry,Président,Commission Des Lois,1959-08-18,Masculin,Doctorat,2,81.7,10000000.0,19,depute74@assemblee-guinee.gn,65.0,False,False,15.52,> 55 ans
+AN-076,Mamadou Alpha Diallo,UFR,Dalaba,Nzérékoré,Président,Commission Agriculture,1980-01-22,Masculin,Doctorat,1,56.3,8000000.0,0,depute75@assemblee-guinee.gn,44.0,False,False,0.0,40-55 ans
+AN-077,Cellou Dalein Diallo,GPC,Kissidougou,Conakry,Député Ordinaire,Commission Santé,1975-07-13,Masculin,Baccalauréat,4,75.4,8000000.0,9,depute76@assemblee-guinee.gn,49.0,False,False,6.79,40-55 ans
+AN-078,Hadja Mariama Sylla,RPG ARC-EN-CIEL,Lélouma,Mamou,Député Ordinaire,Commission Agriculture,1990-10-06,Masculin,Master,2,61.7,15000000.0,7,depute77@assemblee-guinee.gn,34.0,False,False,4.32,< 40 ans
+AN-079,Sékou Koundouno,PEDN,Forécariah,Conakry,Questeur,Commission Santé,1998-09-28,Masculin,Doctorat,3,45.5,10000000.0,17,depute78@assemblee-guinee.gn,26.0,False,False,7.74,< 40 ans
+AN-080,Mamadou Alpha Diallo,PEDN,Kankan,Kankan,Président,Commission Agriculture,1997-01-14,Masculin,Licence,4,95.0,15000000.0,0,depute79@assemblee-guinee.gn,27.0,False,False,0.0,< 40 ans
+AN-081,Sékou Koundouno,GPC,Nzérékoré,Nzérékoré,Président,Commission Des Finances,1994-04-24,Masculin,Master,4,48.2,10000000.0,1,depute80@assemblee-guinee.gn,30.0,False,False,0.48,< 40 ans
+AN-082,Hadja Mariama Sylla,INDEPENDANT,Labé,Mamou,Député Ordinaire,Commission Santé,1962-01-15,Féminin,Doctorat,3,97.0,10000000.0,0,depute81@assemblee-guinee.gn,63.0,False,False,0.0,> 55 ans
+AN-083,Fatoumata Bah Kourouma,UFR,Kindia,Mamou,Secrétaire Général,Commission Santé,1995-03-28,Masculin,Licence,2,66.8,10000000.0,0,depute82@assemblee-guinee.gn,29.0,False,False,0.0,< 40 ans
+AN-084,Sékou Koundouno,UFDG,Boké,Conakry,Député Ordinaire,Commission Des Lois,1991-12-28,Non Renseigné,Master,1,51.1,8000000.0,8,depute83@assemblee-guinee.gn,33.0,False,False,4.09,< 40 ans
+AN-085,Bintou Camara Sow,UPR,Kindia,Boké,Secrétaire Général,Commission Agriculture,1974-06-24,Féminin,Doctorat,1,72.5,20000000.0,12,depute84@assemblee-guinee.gn,50.0,False,False,8.7,40-55 ans
+AN-086,Bintou Camara Sow,UPR,Kankan,Labé,Président,Commission Des Lois,1967-04-20,Masculin,Licence,2,92.4,15000000.0,0,depute85@assemblee-guinee.gn,57.0,False,False,0.0,> 55 ans
+AN-087,Oumar Baldé Diallo,INDEPENDANT,Kissidougou,Mamou,Député Ordinaire,Commission Agriculture,1960-02-09,Masculin,Master,4,83.9,20000000.0,12,depute86@assemblee-guinee.gn,64.0,False,False,10.07,> 55 ans
+AN-088,Bintou Camara Sow,GPC,Faranah,Faranah,Questeur,Commission Des Finances,1979-09-01,Masculin,Doctorat,4,88.4,15000000.0,19,depute87@assemblee-guinee.gn,45.0,False,False,16.8,40-55 ans
+AN-089,Sékou Koundouno,INDEPENDANT,Kissidougou,Faranah,Vice-Président,Commission Des Lois,1964-07-30,Masculin,Master,4,79.5,10000000.0,6,depute88@assemblee-guinee.gn,60.0,False,False,4.77,> 55 ans
+AN-090,Ibrahima Sory Barry,UFDG,Boké,Mamou,Président,Commission Santé,1991-03-04,Masculin,Baccalauréat,4,81.5,8000000.0,1,depute89@assemblee-guinee.gn,33.0,False,False,0.82,< 40 ans
+AN-092,Oumar Baldé Diallo,UFDG,Kankan,Boké,Député Ordinaire,Commission Agriculture,1966-09-15,Féminin,Master,4,55.0,8000000.0,6,depute91@assemblee-guinee.gn,58.0,False,False,3.3,> 55 ans
+AN-093,Sékou Koundouno,PEDN,Dubréka,Mamou,Vice-Président,Commission Santé,1951-04-07,Féminin,Baccalauréat,3,69.4,15000000.0,13,depute92@assemblee-guinee.gn,73.0,False,False,9.02,> 55 ans
+AN-094,Hadja Mariama Sylla,INDEPENDANT,Dubréka,Kankan,Vice-Président,Commission Agriculture,1980-03-30,Féminin,Baccalauréat,4,53.3,8000000.0,17,depute93@assemblee-guinee.gn,44.0,False,False,9.06,40-55 ans
+AN-095,Fatoumata Bah Kourouma,UPR,Dubréka,Labé,Vice-Président,Commission Santé,1976-06-20,Féminin,Master,1,99.3,8000000.0,14,depute94@assemblee-guinee.gn,48.0,False,False,13.9,40-55 ans
+AN-096,Bintou Camara Sow,RPG ARC-EN-CIEL,Boké,Labé,Député Ordinaire,Commission Agriculture,1967-05-01,Féminin,Baccalauréat,4,96.6,20000000.0,1,depute95@assemblee-guinee.gn,57.0,False,False,0.97,> 55 ans
+AN-097,Fatoumata Bah Kourouma,UPR,Faranah,Conakry,Député Ordinaire,Commission Santé,1965-09-29,Féminin,Master,2,42.4,10000000.0,9,depute96@assemblee-guinee.gn,59.0,False,False,3.82,> 55 ans
+AN-098,Bintou Camara Sow,RPG ARC-EN-CIEL,Macenta,Boké,Secrétaire Général,Commission Agriculture,1986-05-19,Féminin,Master,1,82.3,8000000.0,11,depute97@assemblee-guinee.gn,38.0,False,False,9.05,< 40 ans
+AN-099,Ibrahima Sory Barry,INDEPENDANT,Nzérékoré,Kankan,Secrétaire Général,Commission Des Lois,1988-05-15,Féminin,Baccalauréat,2,95.5,10000000.0,16,depute98@assemblee-guinee.gn,36.0,False,False,15.28,< 40 ans
+AN-100,Hadja Mariama Sylla,UFDG,Boké,Nzérékoré,Secrétaire Général,Commission Santé,1996-03-24,Féminin,Doctorat,2,50.8,15000000.0,7,depute99@assemblee-guinee.gn,28.0,False,False,3.56,< 40 ans
+AN-101,Mamadou Diallo,UFR,Boké,Conakry,Questeur,Commission Santé,1979-06-03,Féminin,Master,1,74.1,8000000.0,10,depute100@assemblee-guinee.gn,45.0,False,False,7.41,40-55 ans
+AN-102,Fatoumata Bah,UFDG,Faranah,Faranah,Président,Commission Des Lois,1957-10-13,Féminin,Master,2,94.9,20000000.0,2,depute101@assemblee-guinee.gn,67.0,False,False,1.9,> 55 ans
+AN-103,,UFDG,Faranah,Kankan,Secrétaire Général,Commission Agriculture,1985-12-17,Féminin,Doctorat,2,42.0,15000000.0,5,depute102@assemblee-guinee.gn,39.0,False,False,2.1,< 40 ans
+AN-104,,UFR,Boffa,Faranah,Questeur,Commission Santé,1958-07-23,Féminin,Baccalauréat,4,81.8,15000000.0,8,depute103@assemblee-guinee.gn,66.0,False,False,6.54,> 55 ans
+AN-105,,GPC,Kankan,Kankan,Questeur,Commission Des Lois,1966-07-30,Féminin,Licence,3,57.8,20000000.0,5,depute104@assemblee-guinee.gn,58.0,False,False,2.89,> 55 ans
+AN-106,Hadja Mariama Sylla,UFDG,Lélouma,Kankan,Député Ordinaire,Commission Agriculture,1962-08-13,Féminin,Doctorat,2,95.5,8000000.0,8,depute105@assemblee-guinee.gn,62.0,False,False,7.64,> 55 ans
+AN-107,Oumar Baldé Diallo,UFR,Faranah,Boké,Vice-Président,Commission Santé,1992-11-01,Féminin,Licence,2,98.3,8000000.0,6,depute106@assemblee-guinee.gn,32.0,False,False,5.9,< 40 ans
+AN-108,Bintou Camara Sow,INDEPENDANT,Macenta,Labé,Vice-Président,Commission Santé,1979-01-12,Féminin,Baccalauréat,2,96.7,15000000.0,8,depute107@assemblee-guinee.gn,46.0,False,False,7.74,40-55 ans
+AN-109,Ibrahima Sory Barry,UFR,Lélouma,Kankan,Secrétaire Général,Commission Agriculture,1972-04-03,Féminin,Master,4,68.5,8000000.0,17,depute108@assemblee-guinee.gn,52.0,False,False,11.64,40-55 ans
+AN-110,Oumar Baldé Diallo,UPR,Macenta,Boké,Président,Commission Des Lois,1950-08-12,Féminin,Master,3,91.7,10000000.0,11,depute109@assemblee-guinee.gn,74.0,False,False,10.09,> 55 ans
+AN-111,Sékou Koundouno,RPG ARC-EN-CIEL,Coyah,Nzérékoré,Président,Commission Santé,1973-05-25,Féminin,Baccalauréat,1,90.7,20000000.0,7,depute110@assemblee-guinee.gn,51.0,False,False,6.35,40-55 ans
+AN-112,Oumar Baldé Diallo,UFDG,Kissidougou,Mamou,Président,Commission Agriculture,1984-05-30,Féminin,Baccalauréat,4,59.1,10000000.0,7,depute111@assemblee-guinee.gn,40.0,False,False,4.14,< 40 ans
+AN-113,Mamadou Alpha Diallo,INDEPENDANT,Faranah,Mamou,Questeur,Commission Santé,1971-02-17,Féminin,Baccalauréat,4,89.7,8000000.0,17,depute112@assemblee-guinee.gn,53.0,False,False,15.25,40-55 ans
+AN-114,Sékou Koundouno,INCONNU,Kindia,Labé,Questeur,Commission Agriculture,1990-01-29,Féminin,Baccalauréat,3,42.2,15000000.0,19,depute113@assemblee-guinee.gn,34.0,False,False,8.02,< 40 ans
+AN-115,Bintou Camara Sow,INDEPENDANT,Siguiri,Boké,Questeur,Commission Santé,1973-12-14,Féminin,Baccalauréat,3,75.8,20000000.0,14,depute114@assemblee-guinee.gn,51.0,False,False,10.61,40-55 ans
+AN-116,Hadja Mariama Sylla,UFR,Lélouma,Nzérékoré,Député Ordinaire,Commission Des Finances,1979-07-29,Féminin,Baccalauréat,4,53.8,8000000.0,6,depute115@assemblee-guinee.gn,45.0,False,False,3.23,40-55 ans
+AN-117,Mamadou Alpha Diallo,UFDG,Coyah,Conakry,Président,Commission Des Lois,1977-02-02,Féminin,Baccalauréat,1,47.2,8000000.0,10,depute116@assemblee-guinee.gn,47.0,False,False,4.72,40-55 ans
+AN-118,Fatoumata Bah Kourouma,GPC,Macenta,Kankan,Président,Commission Des Finances,1951-01-10,Féminin,Master,4,44.6,15000000.0,19,depute117@assemblee-guinee.gn,74.0,False,False,8.47,> 55 ans
+AN-119,Bintou Camara Sow,UFR,Labé,Kankan,Président,Commission Des Lois,1973-06-19,Féminin,Licence,3,81.8,15000000.0,15,depute118@assemblee-guinee.gn,51.0,False,False,12.27,40-55 ans
+AN-120,Sékou Koundouno,INDEPENDANT,Mamou,Boké,Vice-Président,Commission Agriculture,1982-04-04,Féminin,Licence,-1,60.4,10000000.0,3,depute119@assemblee-guinee.gn,42.0,False,False,1.81,40-55 ans
+AN200,Ibrahima Sory Barry,INDEPENDANT,Boffa,Labé,Questeur,Commission Santé,1960-08-09,Féminin,Licence,2,58.9,15000000.0,8,depute122@assemblee-guinee.gn,64.0,False,False,4.71,> 55 ans
+an-124,Oumar Baldé Diallo,GPC,Kankan,Mamou,Secrétaire Général,Commission Des Finances,1991-10-03,Féminin,Doctorat,3,72.4,10000000.0,9,depute123@assemblee-guinee.gn,33.0,False,False,6.52,< 40 ans
+AN-125,Mamadou Alpha Diallo,UFDG,Boké,Faranah,Député Ordinaire,Commission Agriculture,1977-07-11,Féminin,Master,3,87.4,20000000.0,13,depute124@assemblee-guinee.gn,47.0,False,False,11.36,40-55 ans
+AN-126,Ibrahima Sory Barry,INDEPENDANT,Mamou,Kindia,Président,Commission Agriculture,1964-04-30,Féminin,Doctorat,4,59.1,15000000.0,10,depute125@assemblee-guinee.gn,60.0,False,False,5.91,> 55 ans
+AN-127,Fatoumata Bah Kourouma,INDEPENDANT,Dubréka,Nzérékoré,Député Ordinaire,Commission Des Lois,1986-05-16,Féminin,Master,3,77.6,8000000.0,17,depute126@assemblee-guinee.gn,38.0,False,False,13.19,< 40 ans
+AN-128,Cellou Dalein Diallo,UFDG,Kindia,Faranah,Président,Commission Santé,1995-01-31,Féminin,Baccalauréat,3,93.2,20000000.0,11,depute127@assemblee-guinee.gn,29.0,False,False,10.25,< 40 ans
+AN-129,Sékou Koundouno,UFDG,Dalaba,Kindia,Vice-Président,Commission Des Lois,1977-11-25,Féminin,Baccalauréat,2,77.0,10000000.0,11,depute128@assemblee-guinee.gn,47.0,False,False,8.47,40-55 ans
+AN-130,Sékou Koundouno,GPC,Coyah,Mamou,Vice-Président,Commission Santé,1960-07-14,Féminin,Licence,3,54.0,10000000.0,12,depute129@assemblee-guinee.gn,64.0,False,False,6.48,> 55 ans
+AN-131,Bintou Camara Sow,INDEPENDANT,Inconnue,Conakry,Député Ordinaire,Commission Des Lois,1976-06-20,Féminin,Licence,2,41.5,10000000.0,12,depute130@assemblee-guinee.gn,48.0,False,False,4.98,40-55 ans
+AN-132,Mamadou Alpha Diallo,GPC,Inconnue,Labé,Questeur,Commission Agriculture,1982-12-22,Féminin,Doctorat,2,92.2,8000000.0,18,depute131@assemblee-guinee.gn,42.0,False,False,16.6,40-55 ans
+AN-133,Ibrahima Sory Barry,INDEPENDANT,Conakry I,Kankan,Secrétaire Général,Commission Agriculture,1969-10-24,Féminin,Doctorat,2,41.3,20000000.0,18,depute132@assemblee-guinee.gn,55.0,False,False,7.43,40-55 ans
+AN-134,Oumar Baldé Diallo,UFR,Conakry-I,Conakry,Président,Commission Des Finances,1969-08-29,Féminin,Licence,2,92.5,20000000.0,13,depute133@assemblee-guinee.gn,55.0,False,False,12.02,40-55 ans
+AN-135,Sékou Koundouno,UPR,Siguiri,Kindia,Président,Commission Agriculture,1961-12-25,Féminin,Baccalauréat,1,71.7,8000000.0,3,depute134@assemblee-guinee.gn,63.0,False,False,2.15,> 55 ans
+AN-136,Sékou Koundouno,INDEPENDANT,Dalaba,Mamou,Secrétaire Général,Commission Agriculture,1992-11-25,Féminin,Master,4,72.05000000000001,20000000.0,12,depute135@assemblee-guinee.gn,32.0,False,False,8.65,< 40 ans
+AN-137,Oumar Baldé Diallo,RPG ARC-EN-CIEL,Siguiri,Mamou,Député Ordinaire,Commission Agriculture,1963-09-29,Féminin,Baccalauréat,1,72.05000000000001,8000000.0,7,depute136@assemblee-guinee.gn,61.0,False,False,5.04,> 55 ans
+AN-138,Fatoumata Bah Kourouma,UPR,Macenta,Nzérékoré,Député Ordinaire,Commission Agriculture,1990-10-26,Féminin,Licence,3,72.05000000000001,8000000.0,18,depute137@assemblee-guinee.gn,34.0,False,False,12.97,< 40 ans
+AN-139,Ibrahima Sory Barry,UPR,Dubréka,Mamou,Président,Commission Des Finances,1983-07-09,Féminin,Master,1,61.0,8000000.0,11,depute138@assemblee-guinee.gn,41.0,False,False,6.71,40-55 ans
+AN-140,Sékou Koundouno,RPG ARC-EN-CIEL,Boké,Faranah,Vice-Président,Commission Santé,1987-04-23,Féminin,Doctorat,1,86.0,10000000.0,17,depute139@assemblee-guinee.gn,37.0,False,False,14.62,< 40 ans
+AN-141,Bintou Camara Sow,RPG ARC-EN-CIEL,Dalaba,Labé,Secrétaire Général,Commission Des Finances,1999-04-11,Féminin,Licence,3,64.1,10000000.0,5,depute140@assemblee-guinee.gn,25.0,False,False,3.2,< 40 ans
+AN-142,Sékou Koundouno,RPG ARC-EN-CIEL,Faranah,Conakry,Président,Commission Des Finances,1992-03-29,Féminin,Baccalauréat,3,68.8,10000000.0,17,depute141@assemblee-guinee.gn,32.0,False,False,11.7,< 40 ans
+AN-143,Hadja Mariama Sylla,GPC,Macenta,Mamou,Vice-Président,Commission Des Lois,1998-03-23,Féminin,Doctorat,3,77.7,10000000.0,18,depute142@assemblee-guinee.gn,26.0,False,False,13.99,< 40 ans
+AN-144,Cellou Dalein Diallo,UPR,Kankan,Mamou,Député Ordinaire,Commission Santé,1969-08-05,Féminin,Doctorat,1,92.4,10000000.0,4,depute143@assemblee-guinee.gn,55.0,False,False,3.7,40-55 ans
+AN-145,Fatoumata Bah Kourouma,INDEPENDANT,Faranah,Kindia,Vice-Président,Commission Des Lois,1972-03-14,Féminin,Licence,1,99.0,8000000.0,8,depute144@assemblee-guinee.gn,52.0,False,False,7.92,40-55 ans
+AN-146,Mamadou Alpha Diallo,UFR,Boffa,Nzérékoré,Questeur,Commission Des Finances,1957-05-06,Féminin,Baccalauréat,3,86.1,15000000.0,2,depute@gmail,67.0,False,False,1.72,> 55 ans
+AN-147,Ibrahima Sory Barry,GPC,Nzérékoré,Mamou,Président,Commission Agriculture,1997-02-22,Féminin,Licence,4,65.1,10000000.0,9,invalide@,27.0,False,False,5.86,< 40 ans
+AN-148,Oumar Baldé Diallo,UFDG,Faranah,Mamou,Secrétaire Général,Commission Santé,1990-01-30,Féminin,Master,4,65.3,15000000.0,18,,34.0,False,False,11.75,< 40 ans
+AN-149,Bintou Camara Sow,UPR,Kissidougou,Kankan,Vice-Président,Commission Agriculture,1997-05-21,Féminin,Master,2,84.3,20000000.0,2,pas_email,27.0,False,False,1.69,< 40 ans
+AN-150,Fatoumata Bah Kourouma,INDEPENDANT,Labé,Mamou,Député Ordinaire,Commission Des Finances,1982-06-16,Féminin,Doctorat,3,54.3,20000000.0,14,depute149@assemblee-guinee.gn,42.0,False,False,7.6,40-55 ans
